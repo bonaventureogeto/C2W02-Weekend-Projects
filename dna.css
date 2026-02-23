@@ -1,0 +1,507 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-weight:  system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: rgb(11, 11, 28);
+    color: white;
+}
+
+
+.nav{
+    position: sticky;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    z-index: 100;
+    border-bottom: 1px black;
+}
+
+.material-symbols-outlined{
+    border: 0.3em solid blue;
+    color: white;
+    background-color: blue;
+    border-radius: 6px;
+    font-size: 1.5em;
+    padding: 3px;
+    border: antiquewhite;
+    
+}
+
+.span{
+    font-weight: 600;
+    color: white;
+    letter-spacing: 0.05px;
+    font-size: 1.5em;
+}
+
+a{
+    text-decoration: none;
+}
+
+.list{
+    list-style: none;
+    display: flex;
+    gap: 2em;
+    align-items: center;
+}
+
+.list a:hover{
+    color: white;
+}
+
+.link-1{
+    color: rgb(162, 158, 158);
+    
+}
+
+.link-2{
+    padding: 8px;
+    border: 1px;
+    margin: 2px;
+    color: white;
+    background-color: blue;
+    border-radius: 2em;
+
+}
+
+.bt-2{
+    padding: 10px;
+    border: 2px;
+    margin: 3px;
+    color:  rgb(162, 158, 158);
+    background-color: rgb(29, 29, 66);
+    border-radius: 3em;
+    text-transform: uppercase;
+    align-items: center;
+    font-weight: bold;
+
+}
+
+.sect-1{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    height: 100vh;
+    
+}
+
+.h1{
+    font-size: 60px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+    color: white;
+} 
+
+.intro{
+    color:  rgb(162, 158, 158);
+    font-size: 1.5rem;
+}
+
+.bold{
+    font-weight: bold;
+    color: white;
+}
+.grid{
+    display:flex ;
+    gap: 20px;
+    grid-template-columns: (3, 1fr);
+    padding-top: 2px;
+    margin-top: 10px;
+}
+
+.cards{
+    border: 1px solid ;
+    border-radius: 1em;
+    margin: 1em;
+    padding: 3em;   
+}
+
+.title{
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+ .articles{
+    font-weight: 1rem;
+    color:  rgb(162, 158, 158);
+ }
+
+
+.sect-3{
+    border-top: 5em solid  rgb(17, 17, 39);
+    border-radius: 1em;
+    margin-top: 3em;
+    padding: 5em;
+    text-align: center;
+}
+
+.h5{
+    font-weight: bold;
+    font-size: 50px;
+    text-align: center;
+
+}
+
+.core{
+    letter-spacing: 0.04em;
+    font-size: 1.3em;
+    text-align: center;
+    color: rgb(162, 158, 158);
+}
+
+.h6{
+    color:white;
+    font-size: 33px;
+    margin-top: 80px;
+    text-align: start;
+    
+}
+
+
+.mastering{
+    border-left: 0.3em solid blue;
+    font-style: italic ;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    margin-left: 1em;
+    text-align: start;
+    padding-left: 2em;
+    margin-top: 30px;
+     
+}
+
+.sect-4{
+
+    border-radius: 1em;
+    margin-top: 80px;
+    padding: 5em;
+    text-align: center;
+    border-top: 0.2rem;
+
+    
+}
+
+
+.production{
+    color:white;
+    font-size: 33px;
+    text-align: start;
+}
+
+.build{
+    border-left: 0.3em solid blue;
+    font-style: italic;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    margin-left: 1em;
+    text-align: start;
+    padding-left: 2em;
+    margin-top: 30px;
+    color: white;
+}
+
+
+.layout{
+    display: flex;
+    gap: 30;
+}
+
+.left-grid.right-text{
+    flex: 1;
+    
+
+}
+
+.left-grid{
+    border: 2px solid rgb(31, 31, 35);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 2em;
+    
+
+}
+    
+    
+
+.left{
+    font-size: 17px;
+    text-align: start;
+    text-transform: uppercase;
+    padding-top: 15px;
+}
+
+.first{
+    color:  rgb(162, 158, 158);
+    text-align: start;
+}
+
+.list-1{
+    color:  rgb(233, 228, 228);
+    text-align: start;
+}
+
+.roles{
+    color: #2edb7f;
+    text-align: start;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.fin{
+    font-weight: bold;
+    font-size: 15px;
+    text-align: start;
+}
+
+.build{
+    color: rgb(162, 158, 158) ;
+    text-align: start;
+    font-size: 14px;
+}
+
+.fin-1{
+    color:  rgb(162, 158, 158);
+    font-weight: bold;
+    text-align: start;
+
+}
+
+.build-1{
+    text-align: start;
+    font-style: italic;
+    color: rgb(162, 158, 158);
+    font-size: 14px;
+
+}
+
+.fin-1{
+    margin-top: 1rem;
+}
+
+.main{
+    border: 1.5px solid  rgb(74, 70, 70);
+    margin: 2em;
+    padding: 3px;
+    border-radius: 0.8em;
+    
+}
+
+.self-asset{
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+.main{
+    background-color: rgb(112, 103, 103);
+}
+.asset{
+    font-size: 40px;
+}
+
+.score{
+    font-size: 20px;
+    color:  rgb(214, 208, 208);
+}
+
+.self{
+    border: 0.7px solid rgb(145, 143, 143) ;
+    border-radius: 0.3em;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.rev{
+    color: blue;
+    text-align: start;
+    font-weight: bold;
+}
+
+.gen{
+    color: rgb(165, 163, 163);
+    list-style: none;
+    font-size: 12px;
+}
+
+.deep{
+    list-style: none;
+    color: rgb(165, 163, 163);
+    font-size: 14px;
+}
+
+.plan{
+    font-size: 3.5em;
+    text-align: center;
+}
+
+.vs{
+    color: rgb(110, 97, 97);
+}
+
+.roadmap{
+    font-size: 20px;
+    color: rgb(165, 163, 163);
+    text-align: center;
+}
+
+.phase{
+    font-weight: bold;
+    font-size: 30px;
+    color: rgb(62, 127, 62);
+}
+
+.target{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.article{
+    color:rgb(165, 163, 163) ;
+
+}
+
+.week{
+    color:rgb(110, 97, 97) ;
+    font-size: 12px;
+}
+
+.final{
+    border: 1px solid  rgb(165, 163, 163);
+    padding: 30px;
+    margin: 30px;
+    border-radius: 1em;
+}
+
+.ready{
+    font-size: 40px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.week-26{
+    color: rgb(165, 163, 163);
+    font-size: 20px;
+    text-align: center;
+    
+}
+
+.rev{
+    color: white;
+    font-weight: bold;
+}
+
+.a{
+    background-color: blue;
+    padding: 15px;
+    padding-left: 1em;
+    border-radius: 1em;
+    border: none;
+    display: block;
+    margin: 0 auto;
+    height: 50px;
+    width: 400px;
+    font-size: 15px;
+    font-weight: bold;
+    
+    
+}
+
+.b{
+    background-color:rgb(165, 163, 163) ;
+    padding: 15px;
+    border-radius: 1em;
+    border: none;
+    display: block;
+    margin: 0 auto;
+    height: 50px;
+    width: 400px;
+    font-size: 15px;
+    font-weight: bold;
+    
+}
+
+.edu-1{
+    border-top: 5em solid  rgb(17, 17, 39);
+    border-radius: 1em;
+    margin-top: 3em;
+    padding: 5em;
+}
+
+.edu{
+    color: rgb(165, 163, 163) ;
+}
+
+.prog{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.high{
+    color: rgb(165, 163, 163);
+    list-style: none;
+    font-size: 15px;
+}
+
+.mc{
+    list-style: none;
+}
+.high:hover{
+    color: green;
+}
+.high-1{
+    color: green;
+    font-weight: bold;
+}
+
+.high-1:hover{
+    color: white;
+}
+
+.footer{
+    list-style: none;
+    justify-content: space-between;
+    margin: 0 auto;
+    display: flex;
+
+    
+}
+.high-2{
+    
+    color: rgb(165, 163, 163);
+    font-size: 12px;
+    list-style: none;
+    display: flex;
+    padding: 0;
+    gap: 4em;
+    list-style: none;
+    
+}
+
+.high-2:hover{
+    color: green;
+}
+
+.edu-1{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 0 auto;
+    gap: 2em;
+}
+
+.concl{
+    list-style-type: none;
+    justify-content: space-between;
+    display: flex;
+    gap: 2em;
+}
+
+.high-3{
+    color:rgb(165, 163, 163) ;
+}
+
